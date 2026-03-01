@@ -10,7 +10,7 @@ export interface TechCategory {
 export interface Experience {
   company: string;
   role: string;
-  type: 'Full-time' | 'Part-time' | 'Internship' | 'Contract' | 'Education';
+  type: "Full-time" | "Part-time" | "Internship" | "Contract" | "Education";
   duration: string;
   current?: boolean;
   achievements: string[];
@@ -32,4 +32,12 @@ export interface SocialLink {
   name: string;
   url: string;
   icon: string;
+}
+
+export interface OpenSourceContribution {
+  project: string;
+  description: string;
+  prUrl: string;
+  commits: number;
+  role: string;
 }

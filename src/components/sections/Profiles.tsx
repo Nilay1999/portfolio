@@ -1,9 +1,10 @@
-import { motion } from 'framer-motion';
-import { GitHubIcon, LeetCodeIcon, ExternalLinkIcon } from '../ui/Icons';
-import { profiles } from '@/data/portfolio';
-import { useGitHubData } from '@/hooks/useGitHubData';
+import { motion } from "framer-motion";
+import { GitHubIcon, LeetCodeIcon, ExternalLinkIcon } from "../ui/Icons";
+import { profiles } from "@/data/portfolio";
+import { useGitHubData } from "@/hooks/useGitHubData";
+import { useLeetCodeData } from "@/hooks/useLeetCodeData";
 
-const GitHubCard = ({ profile }: { profile: typeof profiles[0] }) => {
+const GitHubCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
   const { repos, followers, loading, error } = useGitHubData(profile.username);
 
   return (
@@ -40,7 +41,7 @@ const GitHubCard = ({ profile }: { profile: typeof profiles[0] }) => {
       <div className="flex gap-6 mt-4 pt-4 border-t border-retro-black/5 dark:border-white/5">
         <div>
           <p className="font-semibold text-retro-black dark:text-retro-cream">
-            {loading ? '...' : error ? '—' : repos}
+            {loading ? "..." : error ? "—" : repos}
           </p>
           <p className="text-xs text-retro-gray dark:text-retro-paper/60">
             Repositories
@@ -48,7 +49,7 @@ const GitHubCard = ({ profile }: { profile: typeof profiles[0] }) => {
         </div>
         <div>
           <p className="font-semibold text-retro-black dark:text-retro-cream">
-            {loading ? '...' : error ? '—' : followers}
+            {loading ? "..." : error ? "—" : followers}
           </p>
           <p className="text-xs text-retro-gray dark:text-retro-paper/60">
             Followers
@@ -59,7 +60,9 @@ const GitHubCard = ({ profile }: { profile: typeof profiles[0] }) => {
   );
 };
 
-const LeetCodeCard = ({ profile }: { profile: typeof profiles[0] }) => {
+const LeetCodeCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
+  const { stats, loading, error } = useLeetCodeData(profile.username);
+
   return (
     <motion.a
       href={profile.link}
@@ -95,7 +98,7 @@ const LeetCodeCard = ({ profile }: { profile: typeof profiles[0] }) => {
       <div className="flex gap-6 mt-4 pt-4 border-t border-retro-black/5 dark:border-white/5">
         <div>
           <p className="font-semibold text-retro-black dark:text-retro-cream">
-            470+
+            {loading ? "..." : error ? "500+" : stats?.totalSolved || "500+"}
           </p>
           <p className="text-xs text-retro-gray dark:text-retro-paper/60">
             Problems Solved
@@ -103,10 +106,16 @@ const LeetCodeCard = ({ profile }: { profile: typeof profiles[0] }) => {
         </div>
         <div>
           <p className="font-semibold text-retro-black dark:text-retro-cream">
-            DSA
+            {loading
+              ? "..."
+              : error
+                ? "—"
+                : stats?.ranking
+                  ? `#${stats.ranking.toLocaleString()}`
+                  : "—"}
           </p>
           <p className="text-xs text-retro-gray dark:text-retro-paper/60">
-            Focus Area
+            Ranking
           </p>
         </div>
       </div>
@@ -115,8 +124,8 @@ const LeetCodeCard = ({ profile }: { profile: typeof profiles[0] }) => {
 };
 
 export const Profiles = () => {
-  const githubProfile = profiles.find(p => p.platform === 'GitHub');
-  const leetcodeProfile = profiles.find(p => p.platform === 'LeetCode');
+  const githubProfile = profiles.find((p) => p.platform === "GitHub");
+  const leetcodeProfile = profiles.find((p) => p.platform === "LeetCode");
 
   return (
     <section id="profiles" className="py-8">
@@ -126,13 +135,6 @@ export const Profiles = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <h2 className="text-2xl font-semibold text-retro-black dark:text-retro-cream mb-2">
-          Achievements
-        </h2>
-        <p className="text-retro-gray dark:text-retro-paper/60 mb-8">
-          A few things I'm proud of.
-        </p>
-
         <div className="grid md:grid-cols-2 gap-4">
           {githubProfile && <GitHubCard profile={githubProfile} />}
           {leetcodeProfile && <LeetCodeCard profile={leetcodeProfile} />}

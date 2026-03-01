@@ -1,6 +1,6 @@
-import { motion } from 'framer-motion';
-import { GitHubIcon, LinkedInIcon, LeetCodeIcon } from '../ui/Icons';
-import { socialLinks } from '@/data/portfolio';
+import { motion } from "framer-motion";
+import { GitHubIcon, LinkedInIcon, LeetCodeIcon } from "../ui/Icons";
+import { socialLinks } from "@/data/portfolio";
 
 const iconMap = {
   github: GitHubIcon,
@@ -22,11 +22,30 @@ export const Hero = () => {
 
         <div className="space-y-4 text-retro-gray dark:text-retro-paper/80 leading-relaxed max-w-3xl">
           <p>
-            Hey, I’m a backend engineer who loves deconstructing complex problems into clean, efficient code. Over the last <span className="text-retro-orange font-medium">4+ years</span>,
-            I’ve focused on building the core logic behind distributed systems, ensuring they are both scalable and easy to maintain.
+            Hey, I'm a software engineer who gets a kick out of turning messy,
+            ambiguous problems into systems that are clean, fast, and built to
+            last. Over the last{" "}
+            <span className="text-retro-orange font-medium">4+ years</span>,
+            I've lived mostly in the backend — designing distributed systems,
+            optimizing critical paths, and making sure things don't fall apart
+            under pressure.
           </p>
           <p>
-            I’m a firm believer that great software starts with solving the right problems. Whether I'm working with <span className="font-medium text-retro-black dark:text-retro-cream">Java</span>, <span className="font-medium text-retro-black dark:text-retro-cream">Node.js</span>, or <span className="font-medium text-retro-black dark:text-retro-cream">AWS</span>, my goal is always to slash latency and optimize performance for high-growth <span className="font-medium text-retro-black dark:text-retro-cream">e-commerce</span> and <span className="font-medium text-retro-black dark:text-retro-cream">SaaS</span> platforms.
+            I care a lot about the craft. Whether I'm reaching for{" "}
+            <span className="font-medium text-retro-black dark:text-retro-cream">
+              Java
+            </span>
+            ,{" "}
+            <span className="font-medium text-retro-black dark:text-retro-cream">
+              Node.js
+            </span>
+            , or wiring things together on{" "}
+            <span className="font-medium text-retro-black dark:text-retro-cream">
+              AWS
+            </span>
+            , the goal is always the same — write code that's easy to reason
+            about, scales without drama, and that the next engineer actually
+            wants to work with.
           </p>
         </div>
 

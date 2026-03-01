@@ -4,6 +4,7 @@ import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
 import { TechStack } from './components/sections/TechStack';
 import { Experience } from './components/sections/Experience';
+import { OpenSource } from './components/sections/OpenSource';
 import { Profiles } from './components/sections/Profiles';
 import { Footer } from './components/sections/Footer';
 
@@ -18,6 +19,8 @@ function App() {
           <TechStack />
           <div className="section-divider my-12" />
           <Experience />
+          <div className="section-divider my-12" />
+          <OpenSource />
           <div className="section-divider my-12" />
           <Profiles />
         </main>

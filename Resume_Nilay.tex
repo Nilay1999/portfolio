@@ -1,0 +1,154 @@
+%-------------------------
+% Resume in LaTeX
+% Imply SDE-2 Tailored
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{charter}          % modern, darker serif (replaces Computer Modern)
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\setlength{\footskip}{10pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.75in}
+\addtolength{\evensidemargin}{-0.75in}
+\addtolength{\textwidth}{1.5in}
+\addtolength{\topmargin}{-1.1in}
+\addtolength{\textheight}{1.9in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-1pt}}
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt,topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\vspace*{2pt}
+
+\begin{center}
+    {\LARGE \textbf{Nilay Parmar}} \\[2pt]
+
+    \small
+    Rajkot, Gujarat \,\textbar\,
+    +91 94283 71852 \,\textbar\,
+    \href{mailto:nilayparmar19@gmail.com}{nilayparmar19@gmail.com} \\[2pt]
+
+    \small
+    \href{https://linkedin.com/in/nilay-parmar-b8b978178}{linkedin.com/in/nilay-parmar-b8b978178} \,\textbar\,
+    \href{https://github.com/Nilay1999}{github.com/Nilay1999} \,\textbar\,
+    \href{https://leetcode.com/u/Nilay0911}{leetcode.com/u/Nilay0911}
+\end{center}
+
+\vspace{-10pt}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in,label={},itemsep=0pt,parsep=0pt]
+  \item \small Backend Software Engineer with 5 years of experience building distributed backend systems across Java Spring Boot, Node.js, and event-driven AWS architectures, with a focus on reliability, scalability, and performance.
+\end{itemize}
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in,label={},itemsep=1pt,parsep=0pt]
+  \small{
+    \item \textbf{Languages:} Java, TypeScript, JavaScript, Golang
+    \item \textbf{Backend \& Architecture:} Node.js, NestJS, Express.js, Spring Boot, Hibernate, Microservices, Event-driven Architecture, REST APIs, Saga/CDC Patterns
+    \item \textbf{Cloud \& DevOps:} AWS (Lambda, Step Functions, ECS Fargate, EventBridge, SQS, Kinesis, API Gateway, CloudWatch), Docker, Kubernetes (EKS), ArgoCD, GitLab CI/CD
+    \item \textbf{Databases:} PostgreSQL, MySQL, MongoDB, DynamoDB, Redis
+    \item \textbf{Messaging \& Observability:} RabbitMQ, Grafana, Prometheus, Datadog
+  }
+\end{itemize}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Elevation Services}{Sep 2023 -- Present}
+  {Senior Software Engineer}{}
+  \resumeItemListStart
+    \resumeItem{Built an event-driven ingestion pipeline processing \textbf{1M+ XML records} through \textbf{EventBridge, SQS, and Lambda}, routing shipment and order events with schema validation, \textbf{S3} archival, and \textbf{Aurora} metadata persistence for auditability.}
+    \resumeItem{Designed serverless event-driven pipelines on AWS, owning the \textbf{low-level design} for data contracts, retry semantics, and fault tolerance, processing \textbf{50k+ events daily} at 99.9\% reliability.}
+    \resumeItem{Built and owned \textbf{Java Spring Boot} microservices serving core domains (Products, Taxonomy, Inventory) as internal APIs for Node.js ETL pipelines, owning API contracts, ORM transaction boundaries, and query optimization for high-volume reads.}
+    \resumeItem{Replaced redundant cross-service polling with a \textbf{CDC pattern} using async messaging (Node.js, SQS), cutting sync latency by \textbf{35\%} and reducing DB load across 500+ locations.}
+    \resumeItem{Designed an ETL pipeline using the \textbf{Saga pattern} for transactional rollback and concurrent SKU resolution, processing \textbf{50k+ rows} per run with automated S3 uploads and retry support for failed records.}
+    \resumeItem{Mentored junior engineers through code and design reviews, and drove technical direction on service boundaries and data contracts, keeping delivery unblocked while remaining hands-on across the stack.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Kevit.io}{Nov 2022 -- Sep 2023}
+  {Software Developer}{}
+  \resumeItemListStart
+    \resumeItem{Migrated auth from basic JWT to \textbf{Ory Kratos} across 6 \textbf{NestJS} microservices in an \textbf{NX monorepo} on \textbf{AWS EKS} with \textbf{RabbitMQ}, covering session management, identity flows, and token lifecycle.}
+    \resumeItem{Built \textbf{Stripe} membership payment integration end-to-end, including webhook handling, subscription lifecycle for \textbf{15k+ users}.}
+    \resumeItem{Integrated \textbf{Cal.com} scheduling and \textbf{Directus CMS} APIs, adding dedicated microservices with isolated \textbf{RDS} databases and REST endpoints for each integration.}
+    \resumeItem{Owned full user data migration from the legacy backend to the new system, writing migration scripts and validating data integrity across \textbf{25k+ user records}.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Inexture}{Jun 2021 -- Jul 2022}
+  {Software Developer}{}
+  \resumeItemListStart
+    \resumeItem{Implemented backend APIs and business logic using \textbf{NestJS}, \textbf{TypeScript}, and \textbf{PostgreSQL}, while contributing to NestJS microservices utilizing RabbitMQ, Redis, AWS S3, and AWS SES to support scalable messaging, caching, email workflows.}
+    \resumeItem{Built an internal resource management tool end-to-end (MongoDB, Express.js), covering schema design, business logic, CI/CD, and deployment.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-2pt}
+
+%-----------CONTRIBUTIONS & ACHIEVEMENTS-----------
+\section{Contributions \& Achievements}
+\resumeItemListStart
+  \resumeItem{\textbf{Open Source (CNCF):} Implemented predicate-based search API \& catalog client in \href{https://github.com/backstage/backstage/pull/32874/commits}{\underline{Backstage}}, reviewed and merged by core maintainers.}
+  \resumeItem{Solved \textbf{550+ DSA problems} focused on algorithms, OOP design patterns.}
+\resumeItemListEnd
+
+% -----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Dharmsinh Desai University}{Nadiad, Gujarat}
+    {B.E./B.Tech in Computer Science }{2017-2021}
+\resumeSubHeadingListEnd
+
+\end{document}

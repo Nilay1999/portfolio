@@ -19,10 +19,10 @@ const GitHubCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
     >
       <div className="flex items-start justify-between mb-3">
         <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-retro-paper dark:bg-retro-gray/30">
-            <GitHubIcon className="w-5 h-5 text-retro-gray dark:text-retro-paper/70" />
+          <div className="p-2 rounded-lg bg-light-fill dark:bg-retro-gray/30">
+            <GitHubIcon className="w-5 h-5 text-light-muted dark:text-retro-paper/70" />
           </div>
-          <span className="font-semibold text-retro-black dark:text-retro-cream">
+          <span className="font-semibold text-light-ink dark:text-retro-cream">
             {profile.platform}
           </span>
         </div>
@@ -31,27 +31,27 @@ const GitHubCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
         </span>
       </div>
 
-      <p className="text-sm text-retro-gray dark:text-retro-paper/70 mb-1">
+      <p className="text-sm text-light-muted dark:text-retro-paper/70 mb-1">
         @{profile.username}
       </p>
-      <p className="text-sm text-retro-gray dark:text-retro-paper/70">
+      <p className="text-sm text-light-muted dark:text-retro-paper/70">
         {profile.description}
       </p>
 
-      <div className="flex gap-6 mt-4 pt-4 border-t border-retro-black/5 dark:border-white/5">
+      <div className="flex gap-6 mt-4 pt-4 border-t border-light-border dark:border-white/5">
         <div>
-          <p className="font-semibold text-retro-black dark:text-retro-cream">
+          <p className="font-semibold text-light-ink dark:text-retro-cream">
             {loading ? "..." : error ? "—" : repos}
           </p>
-          <p className="text-xs text-retro-gray dark:text-retro-paper/60">
+          <p className="text-xs text-light-muted dark:text-retro-paper/60">
             Repositories
           </p>
         </div>
         <div>
-          <p className="font-semibold text-retro-black dark:text-retro-cream">
+          <p className="font-semibold text-light-ink dark:text-retro-cream">
             {loading ? "..." : error ? "—" : followers}
           </p>
-          <p className="text-xs text-retro-gray dark:text-retro-paper/60">
+          <p className="text-xs text-light-muted dark:text-retro-paper/60">
             Followers
           </p>
         </div>
@@ -76,10 +76,10 @@ const LeetCodeCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
     >
       <div className="flex items-start justify-between mb-3">
         <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-retro-paper dark:bg-retro-gray/30">
-            <LeetCodeIcon className="w-5 h-5 text-retro-gray dark:text-retro-paper/70" />
+          <div className="p-2 rounded-lg bg-light-fill dark:bg-retro-gray/30">
+            <LeetCodeIcon className="w-5 h-5 text-light-muted dark:text-retro-paper/70" />
           </div>
-          <span className="font-semibold text-retro-black dark:text-retro-cream">
+          <span className="font-semibold text-light-ink dark:text-retro-cream">
             {profile.platform}
           </span>
         </div>
@@ -88,24 +88,24 @@ const LeetCodeCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
         </span>
       </div>
 
-      <p className="text-sm text-retro-gray dark:text-retro-paper/70 mb-1">
+      <p className="text-sm text-light-muted dark:text-retro-paper/70 mb-1">
         @{profile.username}
       </p>
-      <p className="text-sm text-retro-gray dark:text-retro-paper/70">
+      <p className="text-sm text-light-muted dark:text-retro-paper/70">
         {profile.description}
       </p>
 
-      <div className="flex gap-6 mt-4 pt-4 border-t border-retro-black/5 dark:border-white/5">
+      <div className="flex gap-6 mt-4 pt-4 border-t border-light-border dark:border-white/5">
         <div>
-          <p className="font-semibold text-retro-black dark:text-retro-cream">
+          <p className="font-semibold text-light-ink dark:text-retro-cream">
             {loading ? "..." : error ? "500+" : stats?.totalSolved || "500+"}
           </p>
-          <p className="text-xs text-retro-gray dark:text-retro-paper/60">
+          <p className="text-xs text-light-muted dark:text-retro-paper/60">
             Problems Solved
           </p>
         </div>
         <div>
-          <p className="font-semibold text-retro-black dark:text-retro-cream">
+          <p className="font-semibold text-light-ink dark:text-retro-cream">
             {loading
               ? "..."
               : error
@@ -114,7 +114,7 @@ const LeetCodeCard = ({ profile }: { profile: (typeof profiles)[0] }) => {
                   ? `#${stats.ranking.toLocaleString()}`
                   : "—"}
           </p>
-          <p className="text-xs text-retro-gray dark:text-retro-paper/60">
+          <p className="text-xs text-light-muted dark:text-retro-paper/60">
             Ranking
           </p>
         </div>

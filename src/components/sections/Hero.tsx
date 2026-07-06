@@ -16,36 +16,43 @@ export const Hero = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <h1 className="text-3xl md:text-4xl font-semibold text-retro-black dark:text-retro-cream mb-6">
-          Backend-Focused Software Engineer
+        <p className="font-mono text-xs tracking-widest uppercase text-retro-orange mb-4">
+          Senior Backend Engineer
+        </p>
+
+        <h1 className="text-3xl md:text-4xl font-semibold text-light-ink dark:text-retro-cream mb-6">
+          I build backend systems that are reliable, scalable, and practical to operate.
         </h1>
 
-        <div className="space-y-4 text-retro-gray dark:text-retro-paper/80 leading-relaxed max-w-3xl">
+        <div className="space-y-4 text-light-muted dark:text-retro-paper/80 leading-relaxed max-w-3xl">
           <p>
-            Hey, I'm a software engineer who gets a kick out of turning messy,
-            ambiguous problems into systems that are clean, fast, and built to
-            last. Over the last{" "}
-            <span className="text-retro-orange font-medium">4+ years</span>,
-            I've lived mostly in the backend — designing distributed systems,
-            optimizing critical paths, and making sure things don't fall apart
-            under pressure.
+            I’m a backend software engineer with{" "}
+            <span className="text-retro-orange font-medium">5 years</span> of
+            experience building and owning distributed backend systems. My work
+            usually spans low-level design, implementation, and production
+            monitoring, with a strong focus on{" "}
+            <span className="font-medium text-light-ink dark:text-retro-cream">
+              event-driven architectures
+            </span>{" "}
+            , reliability, scalability, and performance under real traffic.
           </p>
           <p>
-            I care a lot about the craft. Whether I'm reaching for{" "}
-            <span className="font-medium text-retro-black dark:text-retro-cream">
-              Java
-            </span>
-            ,{" "}
-            <span className="font-medium text-retro-black dark:text-retro-cream">
+            I work mainly with{" "}
+            
+            <span className="font-medium text-light-ink dark:text-retro-cream">
               Node.js
             </span>
+            ,{" "}
+            <span className="font-medium text-light-ink dark:text-retro-cream">
+              Java Spring Boot
+            </span>
             , or wiring things together on{" "}
-            <span className="font-medium text-retro-black dark:text-retro-cream">
+            <span className="font-medium text-light-ink dark:text-retro-cream">
               AWS
             </span>
-            , the goal is always the same — write code that's easy to reason
-            about, scales without drama, and that the next engineer actually
-            wants to work with.
+            . The goal is straightforward: build systems that are easy to
+            reason about, scale cleanly, and are maintainable for the team
+            working on them.
           </p>
         </div>
 
@@ -55,7 +62,7 @@ export const Hero = () => {
           transition={{ delay: 0.3 }}
           className="mt-8"
         >
-          <p className="text-sm text-retro-gray dark:text-retro-paper/60 mb-3">
+          <p className="text-sm text-light-muted dark:text-retro-paper/60 mb-3">
             Where to find me
           </p>
           <div className="flex items-center gap-3">
@@ -68,7 +75,7 @@ export const Hero = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ y: -2 }}
-                  className="p-2.5 rounded-lg bg-retro-paper dark:bg-retro-gray/30 text-retro-gray dark:text-retro-paper/70 hover:text-retro-orange hover:bg-retro-orange/10 transition-all"
+                  className="p-2.5 rounded-lg bg-light-fill dark:bg-retro-gray/30 text-light-muted dark:text-retro-paper/70 hover:text-retro-orange hover:bg-retro-orange/10 transition-all"
                   aria-label={link.name}
                 >
                   <Icon className="w-5 h-5" />

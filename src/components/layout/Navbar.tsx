@@ -30,7 +30,7 @@ export const Navbar = () => {
         fixed top-0 left-0 right-0 z-50 px-4 py-3
         transition-all duration-300
         ${isScrolled 
-          ? 'bg-retro-cream/80 dark:bg-retro-black/80 backdrop-blur-md border-b border-retro-black/5 dark:border-white/5' 
+          ? 'bg-light-bg/80 dark:bg-retro-black/80 backdrop-blur-md border-b border-light-border dark:border-white/5'
           : 'bg-transparent'
         }
       `}
@@ -40,7 +40,7 @@ export const Navbar = () => {
         <motion.a
           href="#"
           whileHover={{ scale: 1.02 }}
-          className="font-semibold text-lg text-retro-black dark:text-retro-cream"
+          className="font-semibold text-lg text-light-ink dark:text-retro-cream"
         >
           Nilay Parmar
         </motion.a>
@@ -51,7 +51,7 @@ export const Navbar = () => {
               <li key={item.label}>
                 <a
                   href={item.href}
-                  className="text-sm text-retro-gray dark:text-retro-paper/70 hover:text-retro-orange transition-colors"
+                  className="text-sm text-light-muted dark:text-retro-paper/70 hover:text-retro-orange transition-colors"
                 >
                   {item.label}
                 </a>
@@ -61,7 +61,7 @@ export const Navbar = () => {
 
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-lg text-retro-gray dark:text-retro-paper/70 hover:text-retro-orange hover:bg-retro-paper dark:hover:bg-retro-gray/30 transition-all"
+            className="p-2 rounded-lg text-light-muted dark:text-retro-paper/70 hover:text-retro-orange hover:bg-light-fill dark:hover:bg-retro-gray/30 transition-all"
             aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
           >
             {theme === 'light' ? (

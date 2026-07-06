@@ -44,6 +44,8 @@ export const techStack: TechCategory[] = [
       { name: "CloudWatch" }, // New: Essential for monitoring AWS
       { name: "IAM" }, // New: Shows security awareness
       { name: "Docker" },
+      { name: "Kubernetes (EKS)" },
+      { name: "ArgoCD" },
       { name: "Terraform" },
       { name: "GitLab CI/CD" },
       { name: "LocalStack" }, // New: Great for testing AWS locally
@@ -67,6 +69,8 @@ export const techStack: TechCategory[] = [
       { name: "REST / GraphQL" }, // New: API standards
       { name: "Microservices" }, // New: Architectural pattern
       { name: "Event-Driven Design" }, // New: Crucial for your Kinesis exp
+      { name: "Domain-Driven Design" },
+      { name: "Saga & CDC Patterns" },
       { name: "Unit & Integration Testing" }, // New: Shows code reliability
       { name: "Grafana" },
       { name: "Prometheus" },
@@ -80,26 +84,27 @@ export const techStack: TechCategory[] = [
 export const experiences: Experience[] = [
   {
     company: "Elevation Services",
-    role: "Fullstack Software Developer",
+    role: "Senior Software Engineer",
     type: "Full-time",
     duration: "Sep 2023 — Present",
     current: true,
     achievements: [
-      "Implemented serverless, event-driven backend services on AWS (Lambda, Step Functions, EventBridge) to orchestrate complex ETL workflows for a major UK retailer, processing 50k+ product updates daily.",
-      "Developed robust Java Spring Boot microservices using Nomad to manage core e-commerce domains (Products, Taxonomy, Inventory, Supplier & Location), leveraging Hibernate for efficient ORM and transactional integrity.",
-      "Developed a centralized event-processing hub using Java Spring Boot, Nomad clusters and AWS Kinesis. Implemented multithreaded consumers to transform and route high-volume microservice events, significantly improving data consistency across the ecosystem",
-      "Optimized data ingestion pipelines by implementing a Change Data Capture (CDC) pattern with Node.js and SQS, reducing data synchronization latency by 35% across distributed systems.",
-      "Designed and implemented resilient fault-tolerance strategies using Dead Letter Queues (DLQ) and exponential backoff retry mechanisms, ensuring 99.9% data reliability for high-volume supplier feeds.",
-      "Extended the Backstage developer portal by writing custom backend plugins in Node.js, automating repository scaffolding and standardizing CI/CD configurations across engineering teams.",
+      "Built an event-driven ingestion pipeline processing 1M+ XML records through EventBridge → SQS → Lambda, using a strategy pattern to route shipment and order events to their respective APIs, with schema validation, S3 archival, and Aurora metadata persistence for auditability.",
+      "Designed and implemented serverless event-driven data pipelines on AWS (Lambda, Step Functions, EventBridge, SQS), owning low-level design for data contracts, retry semantics, and fault-tolerance handling while processing 50k+ events daily at 99.9% reliability.",
+      "Built and owned Java Spring Boot microservices for core e-commerce domains including Products, Taxonomy, and Inventory, covering API contracts, Hibernate transaction boundaries, and query optimization under 10k+ concurrent users.",
+      "Replaced redundant cross-service polling with a CDC-based async messaging flow using Node.js and SQS, cutting sync latency by 35% and reducing database load across 500+ locations.",
+      "Designed an ETL pipeline using the Saga pattern for transactional rollback, concurrent SKU resolution through internal APIs, and automated S3 uploads, processing 50k+ rows per run with retry support for failed records.",
+      "Established Datadog monitoring standards through a CloudFormation extension, allowing developers to define monitors, filter queries, and email alerts directly in the serverless stack.",
+      "Implemented a custom Backstage plugin for service scaffolding that reduced new service setup from 2 days to 2 hours across 15+ teams, and helped adoption through code reviews and engineering support.",
     ],
     skills: [
       "AWS",
       "Java",
       "Spring Boot",
       "Node.js",
-      "serverless",
+      "Serverless",
+      "Saga & CDC",
       "Backstage",
-      "React",
     ],
   },
   {
@@ -108,18 +113,18 @@ export const experiences: Experience[] = [
     type: "Full-time",
     duration: "Nov 2022 — Sep 2023",
     achievements: [
-      "Developed high-performance microservices in NestJS and TypeScript deployed on AWS EKS, supporting large-scale concurrent requests with low latency through asynchronous messaging and query optimization.",
-      "Integrated third-party services including Twilio, Firebase, and SendGrid for real-time notifications and communication features.",
-      "Implemented standardized error handling, logging, and observability using Sentry and Grafana Loki to improve incident detection and resolution time.",
-      "Centralized authentication and identity management using Ory Kratos, streamlining user lifecycle processes across multiple services.",
+      "Migrated authentication from basic JWT to Ory Kratos across 6 NestJS microservices in an NX monorepo on AWS EKS, covering session management, identity flows, and token lifecycle with RabbitMQ for inter-service messaging.",
+      "Built Stripe membership payment integration end-to-end, including webhook handling, subscription lifecycle, and failure recovery for 25k+ users.",
+      "Integrated Cal.com scheduling and Directus CMS APIs through dedicated microservices, each with isolated RDS databases and REST endpoints.",
+      "Handled full user data migration from the legacy backend, writing migration scripts and validating data integrity across 25k+ user records.",
     ],
     skills: [
       "NestJS",
-      "TypeScript",
       "AWS EKS",
-      "Twilio",
-      "Sentry",
-      "Grafana & Loki",
+      "Ory Kratos",
+      "Stripe",
+      "RabbitMQ",
+      "NX Monorepo",
     ],
   },
   {
@@ -128,10 +133,10 @@ export const experiences: Experience[] = [
     type: "Full-time",
     duration: "Jun 2021 — Jul 2022",
     achievements: [
-      "Developed RESTful APIs using NestJS and TypeScript, implementing Redis-based server-side caching to efficiently handle peak traffic loads.",
-      "Built and deployed a full-stack internal resource management tool, handling database design in MongoDB and backend logic with Express.js.",
+      "Built backend APIs with NestJS and TypeScript, adding a Redis caching layer with custom TTL invalidation that reduced PostgreSQL load by 70% and improved P95 latency from 300ms to 80ms.",
+      "Built an internal resource management tool end-to-end using MongoDB and Express.js, covering schema design, business logic, CI/CD, and deployment, saving 20 engineering hours per week.",
     ],
-    skills: ["NestJS", "TypeScript", "Redis", "MongoDB", "Express.js"],
+    skills: ["NestJS", "TypeScript", "Redis", "PostgreSQL", "MongoDB"],
   },
 ];
 
@@ -147,7 +152,7 @@ export const profiles: ProfileCard[] = [
     username: "Nilay0911",
     link: "https://leetcode.com/u/Nilay0911/",
     description:
-      "500+ problems solved focusing on Data Structures & Algorithms, and System Design.",
+      "550+ problems solved focusing on Data Structures & Algorithms, and System Design.",
   },
 ];
 

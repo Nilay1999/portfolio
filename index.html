@@ -6,19 +6,32 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Nilay Parmar - Backend-focused Software Engineer with 4+ years of experience in Java, Node.js, and AWS." />
-    <meta name="keywords" content="Nilay Parmar, Software Engineer, Backend Developer, Java, Node.js, AWS" />
+        content="Nilay Parmar — Senior Backend Engineer with 5 years building distributed, event-driven systems on AWS with Java Spring Boot, Node.js, and Go." />
+    <meta name="keywords"
+        content="Nilay Parmar, Senior Backend Engineer, Distributed Systems, Event-Driven Architecture, Java, Spring Boot, Node.js, Go, AWS, Microservices" />
     <meta name="author" content="Nilay Parmar" />
-    <meta property="og:title" content="Nilay Parmar | Backend Engineer" />
+    <meta property="og:title" content="Nilay Parmar | Senior Backend Engineer" />
     <meta property="og:description"
-        content="Backend-focused Software Engineer specializing in Java, Node.js, and AWS" />
+        content="Senior Backend Engineer building distributed, event-driven systems on AWS — reliable and scalable under real traffic." />
     <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0E0F13" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
-    <title>Nilay Parmar | Backend Engineer</title>
+    <title>Nilay Parmar | Senior Backend Engineer</title>
+    <script>
+        // Dark-first: apply saved/system theme before paint to avoid a flash.
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                var dark = saved ? saved === 'dark' : !prefersLight;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) { document.documentElement.classList.add('dark'); }
+        })();
+    </script>
 </head>
 
 <body>

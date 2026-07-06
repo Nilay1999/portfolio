@@ -13,17 +13,17 @@ export function OpenSource() {
             <div className="flex items-start justify-between gap-4">
               <div className="flex-1">
                 <div className="flex items-center gap-3 mb-2">
-                  <h3 className="text-xl font-bold text-retro-black dark:text-retro-cream">
+                  <h3 className="text-xl font-bold text-light-ink dark:text-retro-cream">
                     {contribution.project}
                   </h3>
                   <span className="px-3 py-1 text-xs font-medium bg-retro-blue/20 text-retro-blue dark:bg-retro-blue/30 rounded-full">
                     {contribution.role}
                   </span>
                 </div>
-                <p className="text-retro-gray dark:text-retro-cream/70 mb-4">
+                <p className="text-light-muted dark:text-retro-cream/70 mb-4">
                   {contribution.description}
                 </p>
-                <div className="flex items-center gap-4 text-sm text-retro-gray dark:text-retro-cream/60">
+                <div className="flex items-center gap-4 text-sm text-light-muted dark:text-retro-cream/60">
                   <div className="flex items-center gap-1">
                     <GitBranch className="w-4 h-4" />
                     <span>{contribution.commits} commits</span>

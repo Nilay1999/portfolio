@@ -11,7 +11,7 @@ import { Footer } from './components/sections/Footer';
 function App() {
   return (
     <ThemeProvider>
-      <div className="relative min-h-screen bg-retro-cream dark:bg-retro-black transition-colors duration-300">
+      <div className="relative min-h-screen bg-light-bg dark:bg-retro-black transition-colors duration-300">
         <AnimatedBackground />
         <Navbar />
         <main className="max-w-4xl mx-auto px-4">

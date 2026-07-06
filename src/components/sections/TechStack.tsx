@@ -10,10 +10,10 @@ export const TechStack = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <h2 className="text-2xl font-semibold text-retro-black dark:text-retro-cream mb-2">
+        <h2 className="text-2xl font-semibold text-light-ink dark:text-retro-cream mb-2">
           Skills
         </h2>
-        <p className="text-retro-gray dark:text-retro-paper/60 mb-8">
+        <p className="text-light-muted dark:text-retro-paper/60 mb-8">
           Technologies I've worked with and continue to learn.
         </p>
 

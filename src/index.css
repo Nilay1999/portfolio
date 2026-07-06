@@ -8,7 +8,7 @@
   }
   
   body {
-    @apply bg-retro-cream text-retro-black antialiased;
+    @apply bg-light-bg text-light-ink antialiased;
   }
 
   html.dark body {
@@ -28,7 +28,7 @@
   }
 
   ::-webkit-scrollbar-track {
-    @apply bg-retro-paper;
+    @apply bg-light-fill;
   }
 
   html.dark ::-webkit-scrollbar-track {
@@ -42,7 +42,7 @@
 
 @layer components {
   .retro-card {
-    @apply bg-white border border-retro-black/10 rounded-lg;
+    @apply bg-light-surface border border-light-border rounded-lg shadow-sm shadow-retro-black/5;
   }
 
   html.dark .retro-card {
@@ -54,7 +54,7 @@
   }
 
   .retro-btn {
-    @apply px-5 py-2.5 font-medium rounded-lg border border-retro-black/10
+    @apply px-5 py-2.5 font-medium rounded-lg border border-light-border
            transition-all duration-200;
   }
 
@@ -67,7 +67,7 @@
   }
 
   .retro-btn-secondary {
-    @apply retro-btn bg-retro-cream text-retro-black hover:bg-retro-paper;
+    @apply retro-btn bg-light-surface text-light-ink hover:bg-light-fill;
   }
 
   html.dark .retro-btn-secondary {
@@ -76,7 +76,7 @@
 
   .skill-tag {
     @apply inline-flex items-center gap-2 px-3 py-1.5 text-sm font-medium rounded-md
-           bg-retro-paper text-retro-black border border-retro-black/5;
+           bg-light-fill text-light-ink border border-light-border;
   }
 
   html.dark .skill-tag {
@@ -84,7 +84,7 @@
   }
 
   .section-divider {
-    @apply w-full h-px bg-gradient-to-r from-transparent via-retro-black/10 to-transparent;
+    @apply w-full h-px bg-gradient-to-r from-transparent via-light-border to-transparent;
   }
 
   html.dark .section-divider {

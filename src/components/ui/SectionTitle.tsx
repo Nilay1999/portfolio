@@ -14,11 +14,11 @@ export const SectionTitle = ({ title, subtitle }: SectionTitleProps) => {
       transition={{ duration: 0.5 }}
       className="mb-8"
     >
-      <h2 className="text-2xl font-semibold text-retro-black dark:text-retro-cream">
+      <h2 className="text-2xl font-semibold text-light-ink dark:text-retro-cream">
         {title}
       </h2>
       {subtitle && (
-        <p className="text-retro-gray dark:text-retro-paper/60 mt-1">
+        <p className="text-light-muted dark:text-retro-paper/60 mt-1">
           {subtitle}
         </p>
       )}
